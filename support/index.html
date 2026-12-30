@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support — WebDrive for Android and Wear OS</title>
+  <meta name="description" content="Get help installing WebDrive, connecting over Wi-Fi and WebDAV, sending files to a paired watch and managing local storage.">
+  <meta name="theme-color" content="#f7fbf9">
+  <link rel="canonical" href="https://chrns.github.io/webdrive_landing/support/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Support — WebDrive for Android and Wear OS">
+  <meta property="og:description" content="Get help installing WebDrive, connecting over Wi-Fi and WebDAV, sending files to a paired watch and managing local storage.">
+  <meta property="og:url" content="https://chrns.github.io/webdrive_landing/support/">
+  <meta property="og:image" content="https://chrns.github.io/webdrive_landing/assets/preview.png">
+  <meta property="og:image:alt" content="WebDrive transfers files between an Android phone and a Wear OS watch.">
+  <link rel="icon" href="../assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body class="support">
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap mast">
+  <a class="brand" href="../"><img src="../assets/icon.png" width="36" height="36" alt="">WebDrive</a>
+  <nav aria-label="Main">
+    <a href="../">Overview</a>
+    <a href="../#guide">How it works</a>
+    <a aria-current="page" href="../support/">Support</a>
+    <a href="../privacy/">Privacy</a>
+  </nav>
+  <a class="btn small" href="../#download">Get WebDrive <svg aria-hidden="true" class="ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg></a>
+</header>
+<main id="main">
+<section class="wrap document">
+    <p class="eyebrow">WebDrive support</p>
+    <h1>How can we help?</h1>
+    <p class="lead">First transfer? Follow the <a href="../#guide">setup guide</a> for a browser, WebDAV client or paired watch.</p>
+    <h2 id="testing">Installing WebDrive</h2>
+    <details open>
+      <summary>Why does Google Play say “Item not found”?</summary>
+      <p>WebDrive is in internal testing. Open your invitation and join the test with the same Google account you use in the Play Store. Then open the <a href="https://play.google.com/store/apps/details?id=com.chrns.webdrive">WebDrive listing</a> with that account. A newly published test may take a few hours to appear. The phone and watch have separate test tracks. Check that you have access to the one you need.</p>
+    </details>
+    <details>
+      <summary>Can I use the watch without my phone?</summary>
+      <p>Yes. Install WebDrive on the watch, connect it to a trusted Wi-Fi network and tap <b>Start</b>. On a computer on the same network, open the address shown on the watch and enter its code. The paired phone is only needed for phone-to-watch transfers.</p>
+    </details>
+    <h2>Connections and transfers</h2>
+    <details>
+      <summary>Why won’t the address open?</summary>
+      <p>Check that the server is running and both devices are on the same trusted Wi-Fi. Enter the full address in your browser, including <code>http://</code> and the port. Use the current address each time you start the server. A guest network may prevent devices from reaching each other.</p>
+    </details>
+    <details>
+      <summary>How do I connect a WebDAV client?</summary>
+      <p>Append <code>/dav/</code> to the displayed address. For example, if your device shows <code>http://192.168.1.8:8080</code>, enter <code>http://192.168.1.8:8080/dav/</code>. Use the username <code>webdrive</code> and the current code as the password. If the phone is set to allow access without a code, use anonymous access.</p>
+    </details>
+    <details>
+      <summary>Can I turn off the access code?</summary>
+      <p>On your phone, stop the server first. Open <b>Settings</b>, turn off <b>Require access code</b> and start the server again. The choice persists. Anyone who can reach the server can then read, modify or delete shared files. Turn the setting back on to restore the code requirement. On a watch the code is always required.</p>
+    </details>
+    <details>
+      <summary>How do I disconnect everyone?</summary>
+      <p>Stop the server in WebDrive. This ends the session and invalidates the current code and browser access. Files that others have already downloaded stay on their devices. HTTP traffic is unencrypted even with a code. Read more about <a href="../privacy/#wifi">network access</a>.</p>
+    </details>
+    <details>
+      <summary>Why isn’t my watch listed, or why did a transfer stop?</summary>
+      <p>Check that the watch is paired with this Android phone and both devices have Google Play services. Keep them nearby with WebDrive open on both screens. Accept the request within one minute. Make sure there’s enough space and no file with the same name at the destination. If the transfer stops, send the file again.</p>
+    </details>
+    <h2>Files and storage</h2>
+    <details>
+      <summary>Where did my files go?</summary>
+      <p>Open <b>Files</b> in WebDrive on the receiving device. Files live in app storage. On your phone, export a copy to a location you choose if you want it outside WebDrive. You can also download a copy from your browser.</p>
+    </details>
+    <details>
+      <summary>What happens if I uninstall the app?</summary>
+      <p>Uninstalling WebDrive or clearing app storage removes the files stored in the app on that device. Save copies first. Files already exported, downloaded or sent to another device are unaffected.</p>
+    </details>
+    <div class="contact">
+      <h2>Still need help?</h2>
+      <p>Tell us your device model, Android or Wear OS version, and what happened. Keep access codes, private files and screenshots with personal information out of your email.</p>
+      <a class="btn" href="mailto:alex@chrns.com?subject=WebDrive%20support"><svg aria-hidden="true" class="ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg> alex@chrns.com</a>
+    </div>
+  </section>
+</main>
+<footer class="wrap foot">
+  <a class="brand" href="../"><img src="../assets/icon.png" width="36" height="36" alt="">WebDrive</a>
+  <span>© 2026 chrns</span>
+  <nav aria-label="Footer">
+    <a aria-current="page" href="../support/">Support</a>
+    <a href="../privacy/">Privacy policy</a>
+    <a href="mailto:alex@chrns.com">Contact <svg aria-hidden="true" class="ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  </nav>
+</footer>
+</body>
+</html>

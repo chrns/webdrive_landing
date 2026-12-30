@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 570" fill="none">
+  <title>A Wi-Fi folder sharing a photo, a song and a document</title>
+  <defs>
+    <linearGradient id="back" x2=".8" y2=".85">
+      <stop stop-color="#48ecd1"/><stop offset=".32" stop-color="#10bcaa"/><stop offset="1" stop-color="#007365"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" x2=".9" y2=".5">
+      <stop stop-color="#05786e"/><stop offset=".05" stop-color="#0eb7a1"/><stop offset=".52" stop-color="#008578"/><stop offset=".95" stop-color="#046356"/><stop offset="1" stop-color="#1da890"/>
+    </linearGradient>
+    <linearGradient id="face" x1=".14" x2=".51" y2="1">
+      <stop stop-color="#57f1cd"/><stop offset=".24" stop-color="#24d4b6"/><stop offset=".72" stop-color="#09b8a0"/><stop offset="1" stop-color="#019585"/>
+    </linearGradient>
+    <linearGradient id="gloss" x1="0" x2=".92" y2=".35">
+      <stop stop-color="white" stop-opacity=".55"/><stop offset=".27" stop-color="white" stop-opacity=".03"/><stop offset=".72" stop-color="#035748" stop-opacity=".06"/><stop offset="1" stop-color="#27ffd4" stop-opacity=".3"/>
+    </linearGradient>
+    <linearGradient id="page" x2=".18" y2=".94">
+      <stop stop-color="white"/><stop offset=".42" stop-color="#effbf9"/><stop offset="1" stop-color="#97c8c5"/>
+    </linearGradient>
+    <linearGradient id="tile" x2=".25" y2="1">
+      <stop stop-color="#fff"/><stop offset="1" stop-color="#f6fffd"/>
+    </linearGradient>
+    <linearGradient id="glass" x1=".2" x2=".82" y2=".8">
+      <stop stop-color="#fbfffe"/><stop offset=".6" stop-color="#a5f5e4"/><stop offset="1" stop-color="#e6fffb"/>
+    </linearGradient>
+    <linearGradient id="rim">
+      <stop stop-color="#53d3bd"/><stop offset=".1" stop-color="#c6fff0"/><stop offset=".53" stop-color="#6fddce"/><stop offset=".6" stop-color="#effff8"/><stop offset="1" stop-color="#45c9b9"/>
+    </linearGradient>
+    <filter id="floor" x="-70%" y="-100%" width="240%" height="320%"><feGaussianBlur stdDeviation="22"/></filter>
+    <filter id="shade" x="-65%" y="-65%" width="230%" height="250%"><feDropShadow dx="1" dy="16" stdDeviation="13" flood-color="#005d56" flood-opacity=".19"/></filter>
+    <filter id="crease" x="-35%" y="-35%" width="180%" height="185%"><feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#004940" flood-opacity=".23"/></filter>
+    <path id="plate" d="M119 401Q92 391 118 378L304 295Q324 286 349 294L565 361Q596 371 569 385L385 479Q365 490 342 482Z"/>
+    <path id="front" d="M216 398Q204 393 202 379L181 248Q178 225 199 219L483 149Q507 143 511 165L528 306Q531 325 512 333L268 430Q252 436 239 426Z"/>
+    <g id="card">
+      <rect x="-47" y="-43" width="94" height="96" rx="24" fill="#abcfc9"/>
+      <rect x="-47" y="-46" width="94" height="96" rx="24" fill="#d7f2ed"/>
+      <rect x="-47" y="-49" width="94" height="94" rx="23" fill="url(#tile)" stroke="white" stroke-width="3"/>
+    </g>
+  </defs>
+  <!-- Transfer paths and registration marks -->
+  <g stroke="#67b8ad" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 9">
+    <path d="M120 173C135 60 288 18 378 123M466 145C542 38 690 189 552 263M481 370C539 377 629 426 557 476Q474 527 356 489"/>
+    <path d="M184 286C38 256 25 379 129 390"/>
+  </g>
+  <path stroke="#5cbfb2" stroke-width="2" stroke-linecap="round" d="M159 72h13m-6.5-6.5v13M599 302h16m-8-8v16M175 484h12m-6-6v12M408 49h10m-5-5v10"/>
+  <g fill="#11b198"><circle cx="262" cy="67" r="5"/><circle cx="582" cy="235" r="4"/><circle cx="90" cy="295" r="5"/><circle cx="471" cy="502" r="5"/></g>
+  <!-- Two translucent plates -->
+  <ellipse cx="347" cy="449" rx="198" ry="53" fill="#107b70" opacity=".22" filter="url(#floor)"/>
+  <g opacity=".72" transform="translate(0 38)">
+    <use href="#plate" y="7" fill="url(#rim)"/><use href="#plate" fill="url(#glass)" stroke="white" stroke-width="2"/>
+  </g>
+  <use href="#plate" y="10" fill="url(#rim)" stroke="#49c9b1" stroke-width=".8"/>
+  <use href="#plate" fill="url(#glass)" stroke="white" stroke-width="2.5"/>
+  <ellipse transform="rotate(-10 353 371)" cx="353" cy="371" rx="151" ry="37" fill="#006658" opacity=".42" filter="url(#floor)"/>
+  <!-- Folder back, document stack and folded front -->
+  <g filter="url(#crease)">
+    <path d="M178 385L154 166Q152 146 170 141L254 122Q267 119 277 130L294 147L443 114Q464 110 467 130L495 314Q498 329 480 337L253 431Q240 435 225 426L189 407Q178 402 178 385Z" fill="url(#edge)"/>
+    <path d="M189 385L164 164Q162 148 178 144L252 127Q266 123 276 134L294 152L443 118Q459 114 462 135L487 316L242 424L199 400Q190 396 189 385Z" fill="url(#back)" stroke="#67e6d0" stroke-width="2"/>
+    <g transform="matrix(1 -.23 .12 1 185 181)">
+      <rect width="256" height="181" y="-2" rx="13" fill="#a9d8d2"/>
+      <rect width="251" height="183" y="-5" rx="13" fill="url(#page)"/>
+    </g>
+    <g transform="matrix(.96 -.27 .14 1 236 126)">
+      <path d="M0 15Q0 0 15 0H138L186 48V174H0Z" fill="#b5dcda" transform="translate(-5 -1)"/>
+      <path d="M0 15Q0 0 15 0H138L186 48V174H0Z" fill="url(#page)" stroke="white" stroke-width="2"/>
+      <path d="M138 0V35Q138 48 151 48H186" fill="#c4eae6" filter="url(#crease)"/>
+      <path d="M28 37H89M28 57H109" stroke="#80ccc2" stroke-width="7" stroke-linecap="round"/>
+    </g>
+    <path d="M203 214L460 149Q479 144 482 165L501 310L230 408L193 232Z" fill="url(#page)" stroke="white" stroke-width="2"/>
+    <path d="M183 399L178 322L222 256L263 428Q248 440 225 426Z" fill="url(#edge)"/>
+    <use href="#front" x="-3" y="5" fill="url(#edge)"/>
+    <use href="#front" fill="url(#face)" stroke="#81ffe1" stroke-width="3"/>
+    <use href="#front" fill="url(#gloss)"/>
+    <path d="M188 238Q190 228 203 225L481 156" stroke="#dbfff6" stroke-width="2" stroke-linecap="round" opacity=".75"/>
+    <g transform="matrix(1 -.3 .14 1 356 289)" stroke="white" stroke-width="14" stroke-linecap="round" filter="url(#crease)">
+      <path d="M-53 -16Q0 -63 53 -16M-34 5Q0 -26 34 5M-15 25Q0 11 15 25"/>
+      <circle cy="45" r="8" fill="white" stroke="none"/>
+    </g>
+  </g>
+  <!-- Files in transit -->
+  <g transform="translate(110 198) rotate(-12)" filter="url(#shade)">
+    <use href="#card"/>
+    <rect x="-28" y="-27" width="56" height="51" rx="11" fill="#e7deff"/>
+    <circle cx="12" cy="-13" r="6" fill="#9667ee"/>
+    <path d="M-28 5L-15 -9Q-11 -13 -7 -8L5 6L11 0Q15 -5 19 0L28 10V13Q28 24 17 24H-17Q-28 24 -28 13Z" fill="#8959e6"/>
+  </g>
+  <g transform="translate(554 102) rotate(12) scale(.9)" filter="url(#shade)">
+    <use href="#card"/>
+    <path d="M-15 15V-17L19 -27V6" stroke="#ff824b" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M-15 -9L19 -19" stroke="#ff824b" stroke-width="6"/>
+    <g fill="#ff824b"><ellipse cx="-22" cy="16" rx="10" ry="9"/><ellipse cx="12" cy="7" rx="10" ry="9"/></g>
+  </g>
+  <g transform="translate(559 395) rotate(10)" filter="url(#shade)">
+    <use href="#card"/>
+    <path d="M-21 -24Q-21 -31 -14 -31H7L22 -16V20Q22 27 15 27H-14Q-21 27 -21 20Z" fill="#4d90f5"/>
+    <path d="M7 -31V-20Q7 -16 11 -16H22" fill="#b5d8ff"/>
+    <path d="M-10 -5H10M-10 4H10M-10 13H3" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>
